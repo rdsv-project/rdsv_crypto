@@ -1,0 +1,17 @@
+[package]
+name = "rdsv_crypto"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "rdsv_crypto"
+crate-type = ["cdylib"]
+
+[dependencies]
+rustler = "0.34"
+# Dependências serão adicionadas conforme necessário:
+# arkworks-rs (Groth16/Marlin) — ZKP
+# coconut-rs — Credenciais anônimas threshold
+# blake3 — Hashing rápido
+# argon2 — KDF resistente a GPU/ASIC
+# sphinx-packet — Pacotes Sphinx
